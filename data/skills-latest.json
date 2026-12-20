@@ -1,105 +1,9 @@
 {
-  "generatedAt": "2026-12-19T08:05:38.551Z",
-  "count": 39,
+  "generatedAt": "2026-12-20T08:23:52.307Z",
+  "count": 36,
   "unrankedCount": 57,
   "rankingRule": "Only rows with downloads, installs, or stars greater than 0 are ranked.",
   "skills": [
-    {
-      "name": "agent-browser",
-      "description": "Real Skills.sh listing at /vercel-labs/agent-browser/agent-browser. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
-      "tags": [
-        "skills.sh",
-        "vercel-labs",
-        "agent-browser"
-      ],
-      "category": "Browser Automation",
-      "downloads": 2145063,
-      "installs": 2145063,
-      "stars": 0,
-      "views": 2145063,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser"
-        }
-      },
-      "id": "skills-sh-agent-browser-https://skills.sh/vercel-labs/agent-browser/agent-browser",
-      "createdAt": "2026-12-19T08:05:35.128Z",
-      "updatedAt": "2026-12-19T08:05:35.128Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4515
-    },
-    {
-      "name": "design-mobile-apps",
-      "description": "Real Skills.sh listing at /designed-by-ai/skills/design-mobile-apps. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/designed-by-ai/skills/design-mobile-apps",
-      "tags": [
-        "skills.sh",
-        "designed-by-ai",
-        "skills"
-      ],
-      "category": "Coding",
-      "downloads": 2100570,
-      "installs": 2100570,
-      "stars": 0,
-      "views": 2100570,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/designed-by-ai/skills/design-mobile-apps"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/designed-by-ai/skills/design-mobile-apps"
-        }
-      },
-      "id": "skills-sh-design-mobile-apps-https://skills.sh/designed-by-ai/skills/design-mobile-apps",
-      "createdAt": "2026-12-19T08:05:35.025Z",
-      "updatedAt": "2026-12-19T08:05:35.025Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4509
-    },
-    {
-      "name": "ai-video-generation",
-      "description": "Real Skills.sh listing at /beltsh/superpowers/ai-video-generation. Installs are parsed from the page's public schema.org InstallAction metadata.",
-      "platform": "skills-sh",
-      "sourceUrl": "https://skills.sh/beltsh/superpowers/ai-video-generation",
-      "tags": [
-        "skills.sh",
-        "beltsh",
-        "superpowers"
-      ],
-      "category": "Coding",
-      "downloads": 894004,
-      "installs": 894004,
-      "stars": 0,
-      "views": 894004,
-      "metricEvidence": {
-        "installs": {
-          "source": "Skills.sh JSON-LD",
-          "url": "https://skills.sh/beltsh/superpowers/ai-video-generation"
-        },
-        "downloads": {
-          "source": "Skills.sh installs used as install/download signal",
-          "url": "https://skills.sh/beltsh/superpowers/ai-video-generation"
-        }
-      },
-      "id": "skills-sh-ai-video-generation-https://skills.sh/beltsh/superpowers/ai-video-generation",
-      "createdAt": "2026-12-19T08:05:35.460Z",
-      "updatedAt": "2026-12-19T08:05:35.460Z",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 4257
-    },
     {
       "name": "morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
@@ -115,10 +19,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 504222,
-      "views": 624810,
+      "stars": 505064,
+      "views": 625784,
       "createdAt": "2026-04-14T00:51:32Z",
-      "updatedAt": "2026-12-19T08:05:00Z",
+      "updatedAt": "2026-12-20T08:23:35Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -141,10 +45,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 352366,
-      "views": 382248,
+      "stars": 353309,
+      "views": 383251,
       "createdAt": "2026-02-03T11:15:53Z",
-      "updatedAt": "2026-12-19T08:05:14Z",
+      "updatedAt": "2026-12-20T08:23:37Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -171,10 +75,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 340579,
-      "views": 370892,
+      "stars": 341019,
+      "views": 371366,
       "createdAt": "2025-10-09T19:45:18Z",
-      "updatedAt": "2026-12-19T08:05:23Z",
+      "updatedAt": "2026-12-20T08:22:46Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -201,10 +105,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 324813,
-      "views": 372303,
+      "stars": 325316,
+      "views": 372889,
       "createdAt": "2026-01-18T00:51:51Z",
-      "updatedAt": "2026-12-19T08:00:57Z",
+      "updatedAt": "2026-12-20T08:18:30Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -231,10 +135,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 274358,
-      "views": 337048,
+      "stars": 274673,
+      "views": 337434,
       "createdAt": "2025-07-22T22:22:28Z",
-      "updatedAt": "2026-12-19T07:57:46Z",
+      "updatedAt": "2026-12-20T08:19:42Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -244,7 +148,7 @@
       "id": "github-NousResearch/hermes-agent-https://github.com/NousResearch/hermes-agent",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2546
+      "trendingScore": 2547
     },
     {
       "name": "firecrawl/firecrawl",
@@ -261,10 +165,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 221791,
-      "views": 233464,
+      "stars": 222092,
+      "views": 233781,
       "createdAt": "2024-04-15T21:02:29Z",
-      "updatedAt": "2026-12-19T08:03:06Z",
+      "updatedAt": "2026-12-20T08:19:19Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -288,10 +192,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 209625,
-      "views": 234157,
+      "stars": 209996,
+      "views": 234563,
       "createdAt": "2025-09-22T15:53:31Z",
-      "updatedAt": "2026-12-19T07:59:08Z",
+      "updatedAt": "2026-12-20T08:09:50Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -318,10 +222,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 188608,
-      "views": 234382,
+      "stars": 188628,
+      "views": 234401,
       "createdAt": "2023-03-16T09:21:07Z",
-      "updatedAt": "2026-12-19T07:58:21Z",
+      "updatedAt": "2026-12-20T08:22:44Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -344,10 +248,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 176861,
-      "views": 205782,
+      "stars": 176970,
+      "views": 205909,
       "createdAt": "2025-10-13T12:12:29Z",
-      "updatedAt": "2026-12-19T08:02:26Z",
+      "updatedAt": "2026-12-20T08:12:45Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -374,10 +278,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 163319,
-      "views": 189217,
+      "stars": 163372,
+      "views": 189271,
       "createdAt": "2023-04-12T07:40:24Z",
-      "updatedAt": "2026-12-19T08:02:54Z",
+      "updatedAt": "2026-12-20T08:10:09Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -404,10 +308,10 @@
       "category": "Coding",
       "downloads": 0,
       "installs": 0,
-      "stars": 165457,
-      "views": 182791,
+      "stars": 165817,
+      "views": 183192,
       "createdAt": "2025-11-30T11:36:31Z",
-      "updatedAt": "2026-12-19T08:01:17Z",
+      "updatedAt": "2026-12-20T08:17:56Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -434,10 +338,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 162545,
-      "views": 178255,
+      "stars": 162937,
+      "views": 178700,
       "createdAt": "2026-04-03T15:49:07Z",
-      "updatedAt": "2026-12-19T08:02:12Z",
+      "updatedAt": "2026-12-20T08:23:31Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -447,7 +351,7 @@
       "id": "github-Graphify-Labs/graphify-https://github.com/Graphify-Labs/graphify",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2454
+      "trendingScore": 2455
     },
     {
       "name": "farion1231/cc-switch",
@@ -464,10 +368,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 162451,
-      "views": 172994,
+      "stars": 162663,
+      "views": 173224,
       "createdAt": "2025-08-04T14:16:16Z",
-      "updatedAt": "2026-12-19T08:03:12Z",
+      "updatedAt": "2026-12-20T08:22:17Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -477,7 +381,7 @@
       "id": "github-farion1231/cc-switch-https://github.com/farion1231/cc-switch",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2452
+      "trendingScore": 2453
     },
     {
       "name": "langflow-ai/langflow",
@@ -494,10 +398,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 157385,
-      "views": 167907,
+      "stars": 157391,
+      "views": 167917,
       "createdAt": "2023-02-08T22:28:03Z",
-      "updatedAt": "2026-12-19T06:54:50Z",
+      "updatedAt": "2026-12-20T07:58:15Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -524,10 +428,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 148534,
-      "views": 170461,
+      "stars": 148618,
+      "views": 170554,
       "createdAt": "2024-04-29T05:30:25Z",
-      "updatedAt": "2026-12-19T08:00:14Z",
+      "updatedAt": "2026-12-20T08:13:34Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -554,10 +458,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 144910,
-      "views": 166385,
+      "stars": 145046,
+      "views": 166520,
       "createdAt": "2026-03-11T21:22:45Z",
-      "updatedAt": "2026-12-19T08:05:32Z",
+      "updatedAt": "2026-12-20T08:11:23Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -584,10 +488,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 131121,
-      "views": 140023,
+      "stars": 131441,
+      "views": 140374,
       "createdAt": "2026-02-19T21:44:05Z",
-      "updatedAt": "2026-12-19T08:04:31Z",
+      "updatedAt": "2026-12-20T08:23:05Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -597,7 +501,7 @@
       "id": "github-Leonxlnx/taste-skill-https://github.com/Leonxlnx/taste-skill",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2418
+      "trendingScore": 2419
     },
     {
       "name": "pbakaus/impeccable",
@@ -614,10 +518,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 128258,
-      "views": 136090,
+      "stars": 128647,
+      "views": 136506,
       "createdAt": "2025-11-16T01:52:04Z",
-      "updatedAt": "2026-12-19T08:04:56Z",
+      "updatedAt": "2026-12-20T08:20:37Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -627,7 +531,7 @@
       "id": "github-pbakaus/impeccable-https://github.com/pbakaus/impeccable",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2414
+      "trendingScore": 2415
     },
     {
       "name": "addyosmani/agent-skills",
@@ -644,10 +548,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 125673,
-      "views": 138780,
+      "stars": 125839,
+      "views": 138961,
       "createdAt": "2026-02-15T20:20:26Z",
-      "updatedAt": "2026-12-19T07:59:36Z",
+      "updatedAt": "2026-12-20T08:22:26Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -674,10 +578,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 122987,
-      "views": 143533,
+      "stars": 123181,
+      "views": 143758,
       "createdAt": "2026-03-02T15:01:51Z",
-      "updatedAt": "2026-12-19T08:04:51Z",
+      "updatedAt": "2026-12-20T08:10:19Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -704,10 +608,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 127538,
-      "views": 135020,
+      "stars": 127726,
+      "views": 135223,
       "createdAt": "2026-04-04T10:03:00Z",
-      "updatedAt": "2026-12-19T08:04:30Z",
+      "updatedAt": "2026-12-20T08:21:27Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -734,10 +638,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 123872,
-      "views": 137776,
+      "stars": 123942,
+      "views": 137855,
       "createdAt": "2024-10-31T16:00:56Z",
-      "updatedAt": "2026-12-19T07:56:16Z",
+      "updatedAt": "2026-12-20T08:17:54Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -764,10 +668,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 123384,
-      "views": 134224,
+      "stars": 123503,
+      "views": 134373,
       "createdAt": "2025-08-31T20:50:03Z",
-      "updatedAt": "2026-12-19T08:02:47Z",
+      "updatedAt": "2026-12-20T08:14:28Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -794,10 +698,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 122022,
-      "views": 133108,
+      "stars": 122328,
+      "views": 133439,
       "createdAt": "2026-02-24T02:10:24Z",
-      "updatedAt": "2026-12-19T08:05:34Z",
+      "updatedAt": "2026-12-20T08:16:19Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -824,10 +728,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 112751,
-      "views": 125392,
+      "stars": 112846,
+      "views": 125487,
       "createdAt": "2026-04-28T04:25:20Z",
-      "updatedAt": "2026-12-19T07:32:59Z",
+      "updatedAt": "2026-12-20T08:23:08Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -838,36 +742,6 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2397
-    },
-    {
-      "name": "google-gemini/gemini-cli",
-      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "platform": "github",
-      "sourceUrl": "https://github.com/google-gemini/gemini-cli",
-      "tags": [
-        "github",
-        "ai",
-        "ai-agents",
-        "cli",
-        "gemini"
-      ],
-      "category": "MCP",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 110070,
-      "views": 125248,
-      "createdAt": "2025-04-17T17:04:31Z",
-      "updatedAt": "2026-12-19T07:19:43Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/google-gemini/gemini-cli"
-        }
-      },
-      "id": "github-google-gemini/gemini-cli-https://github.com/google-gemini/gemini-cli",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2394
     },
     {
       "name": "tt-a1i/archify",
@@ -884,10 +758,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 112216,
-      "views": 119911,
+      "stars": 112508,
+      "views": 120239,
       "createdAt": "2026-04-15T05:27:37Z",
-      "updatedAt": "2026-12-19T07:52:11Z",
+      "updatedAt": "2026-12-20T08:23:31Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -897,7 +771,37 @@
       "id": "github-tt-a1i/archify-https://github.com/tt-a1i/archify",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2393
+      "trendingScore": 2394
+    },
+    {
+      "name": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "platform": "github",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli",
+      "tags": [
+        "github",
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini"
+      ],
+      "category": "MCP",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 110112,
+      "views": 125299,
+      "createdAt": "2025-04-17T17:04:31Z",
+      "updatedAt": "2026-12-20T08:06:46Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/google-gemini/gemini-cli"
+        }
+      },
+      "id": "github-google-gemini/gemini-cli-https://github.com/google-gemini/gemini-cli",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2394
     },
     {
       "name": "heygen-com/hyperframes",
@@ -914,10 +818,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 110288,
-      "views": 120576,
+      "stars": 110721,
+      "views": 121066,
       "createdAt": "2026-03-10T01:51:06Z",
-      "updatedAt": "2026-12-19T08:03:15Z",
+      "updatedAt": "2026-12-20T08:20:03Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -927,7 +831,7 @@
       "id": "github-heygen-com/hyperframes-https://github.com/heygen-com/hyperframes",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2392
+      "trendingScore": 2393
     },
     {
       "name": "D4Vinci/Scrapling",
@@ -944,10 +848,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 109900,
-      "views": 121507,
+      "stars": 109988,
+      "views": 121602,
       "createdAt": "2024-10-13T20:29:53Z",
-      "updatedAt": "2026-12-19T07:48:03Z",
+      "updatedAt": "2026-12-20T08:09:11Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -974,10 +878,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 107745,
-      "views": 121772,
+      "stars": 107820,
+      "views": 121860,
       "createdAt": "2025-06-07T04:32:30Z",
-      "updatedAt": "2026-12-19T07:58:53Z",
+      "updatedAt": "2026-12-20T07:35:39Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1002,10 +906,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 99366,
-      "views": 122535,
+      "stars": 99385,
+      "views": 122642,
       "createdAt": "2024-11-30T04:49:10Z",
-      "updatedAt": "2026-12-19T07:10:33Z",
+      "updatedAt": "2026-12-20T08:16:42Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1032,10 +936,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 95639,
-      "views": 110280,
+      "stars": 95794,
+      "views": 110456,
       "createdAt": "2026-01-08T17:26:06Z",
-      "updatedAt": "2026-12-19T07:53:02Z",
+      "updatedAt": "2026-12-20T08:15:37Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1049,7 +953,7 @@
     },
     {
       "name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "platform": "github",
       "sourceUrl": "https://github.com/cheaper-inference/OmniRoute",
       "tags": [
@@ -1062,10 +966,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 94922,
-      "views": 110068,
+      "stars": 95118,
+      "views": 110306,
       "createdAt": "2026-02-13T12:38:31Z",
-      "updatedAt": "2026-12-19T07:56:15Z",
+      "updatedAt": "2026-12-20T08:17:55Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1092,10 +996,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 96989,
-      "views": 105229,
+      "stars": 97105,
+      "views": 105358,
       "createdAt": "2026-03-15T02:30:51Z",
-      "updatedAt": "2026-12-19T08:03:02Z",
+      "updatedAt": "2026-12-20T08:14:00Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1122,10 +1026,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 95693,
-      "views": 107337,
+      "stars": 95709,
+      "views": 107366,
       "createdAt": "2023-12-12T06:13:13Z",
-      "updatedAt": "2026-12-19T07:48:27Z",
+      "updatedAt": "2026-12-20T08:06:59Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1152,10 +1056,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 90338,
-      "views": 96213,
+      "stars": 90432,
+      "views": 96322,
       "createdAt": "2026-01-22T16:54:16Z",
-      "updatedAt": "2026-12-19T08:04:03Z",
+      "updatedAt": "2026-12-20T08:22:23Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
