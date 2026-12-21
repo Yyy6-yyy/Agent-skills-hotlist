@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T08:23:52.307Z",
+  "generatedAt": "2026-12-21T09:09:00.022Z",
   "count": 36,
-  "unrankedCount": 57,
+  "unrankedCount": 60,
   "rankingRule": "Only rows with downloads, installs, or stars greater than 0 are ranked.",
   "skills": [
     {
@@ -19,10 +19,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 505064,
-      "views": 625784,
+      "stars": 506086,
+      "views": 626934,
       "createdAt": "2026-04-14T00:51:32Z",
-      "updatedAt": "2026-12-20T08:23:35Z",
+      "updatedAt": "2026-12-21T09:08:03Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -45,10 +45,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 353309,
-      "views": 383251,
+      "stars": 354148,
+      "views": 384161,
       "createdAt": "2026-02-03T11:15:53Z",
-      "updatedAt": "2026-12-20T08:23:37Z",
+      "updatedAt": "2026-12-21T09:07:30Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -58,7 +58,7 @@
       "id": "github-mattpocock/skills-https://github.com/mattpocock/skills",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2578
+      "trendingScore": 2579
     },
     {
       "name": "obra/superpowers",
@@ -75,10 +75,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 341019,
-      "views": 371366,
+      "stars": 341503,
+      "views": 371883,
       "createdAt": "2025-10-09T19:45:18Z",
-      "updatedAt": "2026-12-20T08:22:46Z",
+      "updatedAt": "2026-12-21T09:08:19Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -105,10 +105,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 325316,
-      "views": 372889,
+      "stars": 325926,
+      "views": 373559,
       "createdAt": "2026-01-18T00:51:51Z",
-      "updatedAt": "2026-12-20T08:18:30Z",
+      "updatedAt": "2026-12-21T09:08:29Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -135,10 +135,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 274673,
-      "views": 337434,
+      "stars": 275021,
+      "views": 337899,
       "createdAt": "2025-07-22T22:22:28Z",
-      "updatedAt": "2026-12-20T08:19:42Z",
+      "updatedAt": "2026-12-21T09:05:40Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -165,10 +165,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 222092,
-      "views": 233781,
+      "stars": 222478,
+      "views": 234185,
       "createdAt": "2024-04-15T21:02:29Z",
-      "updatedAt": "2026-12-20T08:19:19Z",
+      "updatedAt": "2026-12-21T09:08:58Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -192,10 +192,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 209996,
-      "views": 234563,
+      "stars": 210366,
+      "views": 234987,
       "createdAt": "2025-09-22T15:53:31Z",
-      "updatedAt": "2026-12-20T08:09:50Z",
+      "updatedAt": "2026-12-21T09:05:09Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -222,10 +222,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 188628,
-      "views": 234401,
+      "stars": 188655,
+      "views": 234423,
       "createdAt": "2023-03-16T09:21:07Z",
-      "updatedAt": "2026-12-20T08:22:44Z",
+      "updatedAt": "2026-12-21T07:08:00Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -248,10 +248,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 176970,
-      "views": 205909,
+      "stars": 177104,
+      "views": 206064,
       "createdAt": "2025-10-13T12:12:29Z",
-      "updatedAt": "2026-12-20T08:12:45Z",
+      "updatedAt": "2026-12-21T09:00:20Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -262,36 +262,6 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2472
-    },
-    {
-      "name": "langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "platform": "github",
-      "sourceUrl": "https://github.com/langgenius/dify",
-      "tags": [
-        "github",
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow"
-      ],
-      "category": "MCP",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 163372,
-      "views": 189271,
-      "createdAt": "2023-04-12T07:40:24Z",
-      "updatedAt": "2026-12-20T08:10:09Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/langgenius/dify"
-        }
-      },
-      "id": "github-langgenius/dify-https://github.com/langgenius/dify",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2459
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -308,10 +278,10 @@
       "category": "Coding",
       "downloads": 0,
       "installs": 0,
-      "stars": 165817,
-      "views": 183192,
+      "stars": 166224,
+      "views": 183639,
       "createdAt": "2025-11-30T11:36:31Z",
-      "updatedAt": "2026-12-20T08:17:56Z",
+      "updatedAt": "2026-12-21T09:05:12Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -321,7 +291,37 @@
       "id": "github-nextlevelbuilder/ui-ux-pro-max-skill-https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2458
+      "trendingScore": 2459
+    },
+    {
+      "name": "langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "platform": "github",
+      "sourceUrl": "https://github.com/langgenius/dify",
+      "tags": [
+        "github",
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow"
+      ],
+      "category": "MCP",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 163439,
+      "views": 189352,
+      "createdAt": "2023-04-12T07:40:24Z",
+      "updatedAt": "2026-12-21T08:20:53Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/langgenius/dify"
+        }
+      },
+      "id": "github-langgenius/dify-https://github.com/langgenius/dify",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2459
     },
     {
       "name": "Graphify-Labs/graphify",
@@ -338,10 +338,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 162937,
-      "views": 178700,
+      "stars": 163366,
+      "views": 179167,
       "createdAt": "2026-04-03T15:49:07Z",
-      "updatedAt": "2026-12-20T08:23:31Z",
+      "updatedAt": "2026-12-21T09:04:59Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -368,10 +368,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 162663,
-      "views": 173224,
+      "stars": 162877,
+      "views": 173449,
       "createdAt": "2025-08-04T14:16:16Z",
-      "updatedAt": "2026-12-20T08:22:17Z",
+      "updatedAt": "2026-12-21T08:59:55Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -398,10 +398,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 157391,
-      "views": 167917,
+      "stars": 157407,
+      "views": 167938,
       "createdAt": "2023-02-08T22:28:03Z",
-      "updatedAt": "2026-12-20T07:58:15Z",
+      "updatedAt": "2026-12-21T07:49:26Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -428,10 +428,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 148618,
-      "views": 170554,
+      "stars": 148735,
+      "views": 170689,
       "createdAt": "2024-04-29T05:30:25Z",
-      "updatedAt": "2026-12-20T08:13:34Z",
+      "updatedAt": "2026-12-21T09:07:19Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -458,10 +458,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 145046,
-      "views": 166520,
+      "stars": 145193,
+      "views": 166678,
       "createdAt": "2026-03-11T21:22:45Z",
-      "updatedAt": "2026-12-20T08:11:23Z",
+      "updatedAt": "2026-12-21T09:01:00Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -471,7 +471,7 @@
       "id": "github-garrytan/gstack-https://github.com/garrytan/gstack",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2439
+      "trendingScore": 2440
     },
     {
       "name": "Leonxlnx/taste-skill",
@@ -488,10 +488,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 131441,
-      "views": 140374,
+      "stars": 131834,
+      "views": 140797,
       "createdAt": "2026-02-19T21:44:05Z",
-      "updatedAt": "2026-12-20T08:23:05Z",
+      "updatedAt": "2026-12-21T09:04:47Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -518,10 +518,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 128647,
-      "views": 136506,
+      "stars": 129023,
+      "views": 136914,
       "createdAt": "2025-11-16T01:52:04Z",
-      "updatedAt": "2026-12-20T08:20:37Z",
+      "updatedAt": "2026-12-21T09:05:21Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -532,36 +532,6 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2415
-    },
-    {
-      "name": "addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "platform": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills",
-      "tags": [
-        "github",
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex"
-      ],
-      "category": "Agent Workflow",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 125839,
-      "views": 138961,
-      "createdAt": "2026-02-15T20:20:26Z",
-      "updatedAt": "2026-12-20T08:22:26Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/addyosmani/agent-skills"
-        }
-      },
-      "id": "github-addyosmani/agent-skills-https://github.com/addyosmani/agent-skills",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2414
     },
     {
       "name": "paperclipai/paperclip",
@@ -578,10 +548,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 123181,
-      "views": 143758,
+      "stars": 123404,
+      "views": 144013,
       "createdAt": "2026-03-02T15:01:51Z",
-      "updatedAt": "2026-12-20T08:10:19Z",
+      "updatedAt": "2026-12-21T09:02:09Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -591,7 +561,7 @@
       "id": "github-paperclipai/paperclip-https://github.com/paperclipai/paperclip",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2414
+      "trendingScore": 2415
     },
     {
       "name": "JuliusBrussee/caveman",
@@ -608,10 +578,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 127726,
-      "views": 135223,
+      "stars": 127939,
+      "views": 135443,
       "createdAt": "2026-04-04T10:03:00Z",
-      "updatedAt": "2026-12-20T08:21:27Z",
+      "updatedAt": "2026-12-21T09:07:27Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -621,7 +591,37 @@
       "id": "github-JuliusBrussee/caveman-https://github.com/JuliusBrussee/caveman",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2413
+      "trendingScore": 2414
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "platform": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills",
+      "tags": [
+        "github",
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "category": "Agent Workflow",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 125994,
+      "views": 139124,
+      "createdAt": "2026-02-15T20:20:26Z",
+      "updatedAt": "2026-12-21T09:01:23Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      },
+      "id": "github-addyosmani/agent-skills-https://github.com/addyosmani/agent-skills",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2414
     },
     {
       "name": "browser-use/browser-use",
@@ -638,10 +638,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 123942,
-      "views": 137855,
+      "stars": 124017,
+      "views": 137943,
       "createdAt": "2024-10-31T16:00:56Z",
-      "updatedAt": "2026-12-20T08:17:54Z",
+      "updatedAt": "2026-12-21T08:52:44Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -668,10 +668,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 123503,
-      "views": 134373,
+      "stars": 123648,
+      "views": 134546,
       "createdAt": "2025-08-31T20:50:03Z",
-      "updatedAt": "2026-12-20T08:14:28Z",
+      "updatedAt": "2026-12-21T09:07:21Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -698,10 +698,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 122328,
-      "views": 133439,
+      "stars": 122588,
+      "views": 133723,
       "createdAt": "2026-02-24T02:10:24Z",
-      "updatedAt": "2026-12-20T08:16:19Z",
+      "updatedAt": "2026-12-21T09:05:57Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -711,7 +711,7 @@
       "id": "github-Panniantong/Agent-Reach-https://github.com/Panniantong/Agent-Reach",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2408
+      "trendingScore": 2409
     },
     {
       "name": "nexu-io/open-design",
@@ -728,10 +728,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 112846,
-      "views": 125487,
+      "stars": 112966,
+      "views": 125620,
       "createdAt": "2026-04-28T04:25:20Z",
-      "updatedAt": "2026-12-20T08:23:08Z",
+      "updatedAt": "2026-12-21T08:59:54Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -742,36 +742,6 @@
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2397
-    },
-    {
-      "name": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "platform": "github",
-      "sourceUrl": "https://github.com/tt-a1i/archify",
-      "tags": [
-        "github",
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code"
-      ],
-      "category": "Agent Workflow",
-      "downloads": 0,
-      "installs": 0,
-      "stars": 112508,
-      "views": 120239,
-      "createdAt": "2026-04-15T05:27:37Z",
-      "updatedAt": "2026-12-20T08:23:31Z",
-      "metricEvidence": {
-        "stars": {
-          "source": "GitHub Search API stargazers_count",
-          "url": "https://github.com/tt-a1i/archify"
-        }
-      },
-      "id": "github-tt-a1i/archify-https://github.com/tt-a1i/archify",
-      "rankDelta": 0,
-      "isNewEntrant": false,
-      "trendingScore": 2394
     },
     {
       "name": "google-gemini/gemini-cli",
@@ -788,10 +758,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 110112,
-      "views": 125299,
+      "stars": 110150,
+      "views": 125344,
       "createdAt": "2025-04-17T17:04:31Z",
-      "updatedAt": "2026-12-20T08:06:46Z",
+      "updatedAt": "2026-12-21T09:00:00Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -799,6 +769,36 @@
         }
       },
       "id": "github-google-gemini/gemini-cli-https://github.com/google-gemini/gemini-cli",
+      "rankDelta": 0,
+      "isNewEntrant": false,
+      "trendingScore": 2395
+    },
+    {
+      "name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "platform": "github",
+      "sourceUrl": "https://github.com/tt-a1i/archify",
+      "tags": [
+        "github",
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code"
+      ],
+      "category": "Agent Workflow",
+      "downloads": 0,
+      "installs": 0,
+      "stars": 112846,
+      "views": 120620,
+      "createdAt": "2026-04-15T05:27:37Z",
+      "updatedAt": "2026-12-21T09:08:44Z",
+      "metricEvidence": {
+        "stars": {
+          "source": "GitHub Search API stargazers_count",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      },
+      "id": "github-tt-a1i/archify-https://github.com/tt-a1i/archify",
       "rankDelta": 0,
       "isNewEntrant": false,
       "trendingScore": 2394
@@ -818,10 +818,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 110721,
-      "views": 121066,
+      "stars": 111263,
+      "views": 121674,
       "createdAt": "2026-03-10T01:51:06Z",
-      "updatedAt": "2026-12-20T08:20:03Z",
+      "updatedAt": "2026-12-21T09:07:49Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -848,10 +848,10 @@
       "category": "Browser Automation",
       "downloads": 0,
       "installs": 0,
-      "stars": 109988,
-      "views": 121602,
+      "stars": 110127,
+      "views": 121756,
       "createdAt": "2024-10-13T20:29:53Z",
-      "updatedAt": "2026-12-20T08:09:11Z",
+      "updatedAt": "2026-12-21T09:02:06Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -878,10 +878,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 107820,
-      "views": 121860,
+      "stars": 107938,
+      "views": 121997,
       "createdAt": "2025-06-07T04:32:30Z",
-      "updatedAt": "2026-12-20T07:35:39Z",
+      "updatedAt": "2026-12-21T09:08:08Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -906,10 +906,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 99385,
-      "views": 122642,
+      "stars": 99427,
+      "views": 122793,
       "createdAt": "2024-11-30T04:49:10Z",
-      "updatedAt": "2026-12-20T08:16:42Z",
+      "updatedAt": "2026-12-21T08:59:52Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -936,10 +936,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 95794,
-      "views": 110456,
+      "stars": 95899,
+      "views": 110578,
       "createdAt": "2026-01-08T17:26:06Z",
-      "updatedAt": "2026-12-20T08:15:37Z",
+      "updatedAt": "2026-12-21T08:52:39Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -953,7 +953,7 @@
     },
     {
       "name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "platform": "github",
       "sourceUrl": "https://github.com/cheaper-inference/OmniRoute",
       "tags": [
@@ -966,10 +966,10 @@
       "category": "MCP",
       "downloads": 0,
       "installs": 0,
-      "stars": 95118,
-      "views": 110306,
+      "stars": 95336,
+      "views": 110564,
       "createdAt": "2026-02-13T12:38:31Z",
-      "updatedAt": "2026-12-20T08:17:55Z",
+      "updatedAt": "2026-12-21T09:05:56Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -979,7 +979,7 @@
       "id": "github-cheaper-inference/OmniRoute-https://github.com/cheaper-inference/OmniRoute",
       "rankDelta": 0,
       "isNewEntrant": false,
-      "trendingScore": 2372
+      "trendingScore": 2373
     },
     {
       "name": "KnowifyLab/Understand-Anything",
@@ -996,10 +996,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 97105,
-      "views": 105358,
+      "stars": 97229,
+      "views": 105488,
       "createdAt": "2026-03-15T02:30:51Z",
-      "updatedAt": "2026-12-20T08:14:00Z",
+      "updatedAt": "2026-12-21T09:05:57Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1026,10 +1026,10 @@
       "category": "Data Analysis",
       "downloads": 0,
       "installs": 0,
-      "stars": 95709,
-      "views": 107366,
+      "stars": 95748,
+      "views": 107410,
       "createdAt": "2023-12-12T06:13:13Z",
-      "updatedAt": "2026-12-20T08:06:59Z",
+      "updatedAt": "2026-12-21T08:42:42Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
@@ -1056,10 +1056,10 @@
       "category": "Agent Workflow",
       "downloads": 0,
       "installs": 0,
-      "stars": 90432,
-      "views": 96322,
+      "stars": 90559,
+      "views": 96455,
       "createdAt": "2026-01-22T16:54:16Z",
-      "updatedAt": "2026-12-20T08:22:23Z",
+      "updatedAt": "2026-12-21T08:56:58Z",
       "metricEvidence": {
         "stars": {
           "source": "GitHub Search API stargazers_count",
